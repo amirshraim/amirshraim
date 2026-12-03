@@ -30,6 +30,6 @@ negative results reported.
 
 ### Looking for
 - Groups with analog crossbar hardware (RRAM, PCM, Flash) to test these predictions on silicon.
-- Funded MSc/PhD opportunities in analog and in-memory computing for AI.
+- Research collaborations and data partnerships in analog in-memory computing for AI.
 
 [LinkedIn](https://www.linkedin.com/in/amirshraim/) · amirjshraim@gmail.com
