@@ -20,6 +20,10 @@ the Limits of an Approximate IR-Drop Model** (Zenodo, 2026, not yet peer-reviewe
 All results are from simulation checked against ngspice and published chip data, not from
 measurements on a physical chip.
 
+### Current focus
+Studying published measured data from analog memory chips (programming accuracy, noise and
+drift) to find behavior that current methods for analog AI do not yet account for.
+
 ### How I work
 Hypotheses registered before each experiment · 5 seeds per comparison · open code and raw data ·
 negative results reported.
